@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bhavyakshi Cake Corner</title>
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="style.css">
+
+  <!-- Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+
+<body>
+
+<!-- HEADER -->
+<header>
+  <nav class="navbar">
+    <div class="nav-left">
+   <h2 class="logo">
+  <img src="images/logo.png" alt="Bhavyakshi Cake Corner">
+</h2>
+
+    <ul class="nav-menu">
+        <li><a href="#">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#menu">Menu</a></li>
+        <li><a href="#theme">Theme Cake</a></li>
+        <li><a href="#contact-section">Contact</a></li>
+      </ul>
+    </div>
+    <div class="nav-right">
+     
+      <a href="#contact-section" class="btn">Buy Now</a>
+    </div>
+  </nav>
+</header>
+
+<!-- HERO -->
+<section class="hero-section">
+  <div class="section-content">
+    <div class="hero-details">
+      <h1>Delicious Cakes for Every Occasion</h1>
+      <p>
+        Welcome to Bhavyakshi Cake Corner, where every cake is baked with love
+        and crafted to make your moments special.
+      </p>
+      <a href="#contact-section" class="order-now">Order Now</a>
+    </div>
+    <div class="hero-image">
+      <img src="images/home-removebg-preview.png" alt="Cake">
+    </div>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section class="about-us" id="about">
+  <div class="section-content">
+    <div class="about-image">
+      <img src="images/1768389069117.jpg" alt="About Image">
+    </div>
+    <div class="about-details">
+      <h1 class="section-title">About Us</h1>
+      <p>
+        About Us — Baked with Love, Served with Pride<br><br>
+        At Bhavyakshi’z Cake Corner, we don’t settle for anything less than the very best. 
+        From the very first cake to the very last, we bake with one simple promise: only excellence leaves our kitchen.<br><br>
+        We bake the old-school way—real ingredients, real recipes, real soul. No shortcuts, no compromises. Around here, it’s everything or nothing at all.<br><br>
+        What makes us proudest? The genuine love and gratitude our customers share after receiving their orders. 
+        Every smile, every kind message, every five-star review reminds us why we do what we do.<br><br>
+        We always aim for the highest standard, working hard to bring your ideas to life just the way you imagined them. 
+        What started as a simple dream of a mother of two has grown into something deeply personal—Bhavyakshi’z Cake Corner 
+        is not just a bakery, it’s a piece of her heart, shared through every single bake.
+      </p>
+    </div>
+  </div>
+</section>
+
+<!-- MENU -->
+<section class="menu-section" id="menu">
+  <h1 class="section-title">Our Exclusive Cakes</h1>
+  <div class="section-content">
+    <div class="menu-list">
+      <div class="menu-item"><img src="images/1768389069078.jpg"><h3>Cakes</h3></div>
+      <div class="menu-item"><img src="images/1768389069090.jpg"><h3>Dry Cake</h3></div>
+      <div class="menu-item"><img src="images/1768389069103.jpg"><h3>Chocolate Cake</h3></div>
+      <div class="menu-item"><img src="images/theme9.jpeg"><h3>Anniversary Cake</h3></div>
+      <div class="menu-item"><img src="images/1768389069129.jpg"><h3>Brownies</h3></div>
+      <div class="menu-item"><img src="images/theme10.jpeg"><h3>Cream Cake</h3></div>
+    </div>
+  </div>
+</section>
+
+<!-- THEME CAKES -->
+<section class="menu-section theme-section" id="theme">
+  <h1 class="section-title">Theme Cakes</h1>
+  <div class="section-content">
+    <div class="menu-list">
+      <div class="menu-item"><img src="images/theme1.jpeg"></div>
+      <div class="menu-item"><img src="images/theme2.jpeg"></div>
+      <div class="menu-item"><img src="images/theme3.jpeg"></div>
+      <div class="menu-item"><img src="images/theme4.jpeg"></div>
+      <div class="menu-item"><img src="images/theme5.jpeg"></div>
+      <div class="menu-item"><img src="images/theme6.jpeg"></div>
+      <div class="menu-item"><img src="images/theme7.jpeg"></div>
+      <div class="menu-item"><img src="images/theme8.jpeg"></div>
+      <div class="menu-item"><img src="images/theme9.jpeg"></div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT / ORDER -->
+<section class="contact-us" id="contact-section">
+  <h1 class="section-title">Contact Form</h1>
+  <div class="section-content">
+
+    <div class="contact-details">
+      <div>
+        <i class="fa-solid fa-location-dot"></i>
+        <p>
+          <a href="https://www.google.com/maps/place/Bhavyakshi%E2%80%99s+cake/@30.6231608,76.3915637,17z/" target="_blank">
+            Professor Colony, Sirhind
+          </a>
+        </p>
+      </div>
+      <div>
+        <i class="fa-solid fa-clock"></i>
+        <p>Mon–Sun: 7 AM – 10 PM</p>
+      </div>
+      <div>
+        <i class="fa-solid fa-phone"></i>
+        <p><a href="tel:+918146620013">+91 8146620013</a></p>
+      </div>
+    </div>
+
+    <div class="contact-form">
+      <form id="cakeForm">
+
+        <input type="date" id="date" required>
+        <input type="time" id="time" required>
+        <input type="tel" id="phone" name="phone" placeholder="Contact Number" 
+               pattern="[0-9]{10}" 
+               title="Please enter a valid 10-digit contact number" 
+               required>
+        <input type="number" id="quantity" placeholder="Quantity" min="1" required>
+        <input type="text" id="occasion" placeholder="Occasion">
+        <input type="text" id="flavour" placeholder="Flavour">
+        <input type="text" id="themeInput" placeholder="Theme / Design">
+        <input type="text" id="cakeName" placeholder="Name on Cake">
+        <button type="submit" class="submit">Submit</button>
+      </form>
+    </div>
+
+  </div>
+</section>
+
+<!-- FOOTER -->
+<section class="footer">
+  <div class="section-content">
+    <p>© 2026 Bhavyakshi'z Cake Corner</p>
+    <div class="social-links">
+      <a href="https://www.instagram.com/bhavyakshiz_cake_corner" target="_blank">
+        <i class="fa-brands fa-instagram"></i>
+      </a>
+      <a href="https://www.facebook.com/bhavyakshizcakecorner" target="_blank">
+        <i class="fa-brands fa-facebook"></i>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- WHATSAPP SCRIPT -->
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+
+  // Block past date
+  document.getElementById("date").min = new Date().toISOString().split("T")[0];
+
+  // Form submit
+  document.getElementById("cakeForm").addEventListener("submit", function(e){
+    e.preventDefault();
+
+    var date = document.getElementById("date").value;
+    var time = document.getElementById("time").value;
+    var phone = document.getElementById("phone").value;
+    var quantity = document.getElementById("quantity").value;
+    var occasion = document.getElementById("occasion").value;
+    var flavour = document.getElementById("flavour").value;
+    var themeInput = document.getElementById("themeInput").value;
+    var cakeName = document.getElementById("cakeName").value;
+
+    // WhatsApp message
+    var msg =
+      "🎂 Bhavyakshi Cake Corner 🎂\n\n" +
+      "📅 Date: " + date + "\n" +
+      "⏰ Time: " + time + "\n" +
+      "📞 Contact: " + phone + "\n" +
+      "🎂 Quantity: " + quantity + "\n" +
+      "🎉 Occasion: " + occasion + "\n" +
+      "🍫 Flavour: " + flavour + "\n" +
+      "🎨 Theme: " + themeInput + "\n" +
+      "✍️ Name on Cake: " + cakeName;
+
+    window.open(
+      "https://wa.me/918146620013?text=" + encodeURIComponent(msg),
+      "_blank"
+    );
+  });
+});
+</script>
+
+</body>
+</html>
